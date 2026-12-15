@@ -1,0 +1,28 @@
+# pip freeze of a clean Python 3.11 env with only requirements.txt installed: the exact
+# versions the service and tests were verified with. The model is a pickle, so it must be
+# loaded with these scikit-learn/numpy/scipy versions.
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+click==8.5.1
+cloudpickle==3.1.3
+fastapi==0.152.0
+h11==0.16.0
+idna==3.22
+joblib==1.6.0
+kafka-python==3.0.11
+narwhals==2.31.0
+numpy==2.4.6
+opentelemetry-api==1.46.1
+pandas==3.0.6
+pydantic==2.14.4
+pydantic_core==2.50.5
+python-dateutil==4.0.0
+scikit-learn==1.9.1
+scipy==1.17.1
+starlette==1.10.0
+threadpoolctl==3.8.0
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+tzdata==2026.6
+uvicorn==0.54.0
